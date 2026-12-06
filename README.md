@@ -1,4 +1,4 @@
-# Neguse Solomon Mekonnen 👋
+# Neguse Solomon Mekonnen 👋🏿
 ### Engineering • Technology • Research
 
 I am a **Civil & Software Engineer** and **Researcher** dedicated to the intersection of Structural Engineering, Computer Science, and Data-Driven Systems. I combine engineering principles, Bayesian reliability, and modern software architecture to design, analyze, and build intelligent, resilient systems, ranging from physical infrastructure to scalable digital tools and AI-powered applications.
